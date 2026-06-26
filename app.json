@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "HelpDesk",
+    "slug": "HelpDesk",
+    "version": "1.0.0",
+    "extra": {
+      "eas": {
+        "projectId": "6e3ed265-a317-4e31-b508-28632eb198f4"
+      }
+    },
+    "owner": "brayanalv",
+    "android": {
+      "package": "com.brayanalv.helpdesk"
+    }
+  }
+}

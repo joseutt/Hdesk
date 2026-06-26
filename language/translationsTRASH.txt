@@ -1,0 +1,14 @@
+export const translations = {
+    es: {
+        tickets: 'Pantalla de Tickets',
+        inProcess: 'Pantalla En Proceso',
+        account: 'Pantalla de Cuenta',
+        changeLanguage: 'Cambiar Idioma',
+    },
+    en: {
+        tickets: 'Tickets Screen',
+        inProcess: 'In Process Screen',
+        account: 'Account Screen',
+        changeLanguage: 'Change Language',
+    },
+};
